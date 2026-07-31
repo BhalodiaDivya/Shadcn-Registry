@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "divya-ui",
+  "homepage": "https://divya-shadcn-ui.vercel.app",
+  "items": [
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "A beautiful reusable button.",
+      "files": [
+        {
+          "path": "registry/ui/button/button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}

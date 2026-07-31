@@ -1,0 +1,14 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button",
+  "title": "Button",
+  "description": "A beautiful reusable button.",
+  "files": [
+    {
+      "path": "registry/ui/button/button.tsx",
+      "content": "import * as React from \"react\";\r\nimport { cva, type VariantProps } from \"class-variance-authority\";\r\n\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst buttonVariants = cva(\r\n  \"inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors duration-200 disabled:pointer-events-none disabled:opacity-50\",\r\n  {\r\n    variants: {\r\n      variant: {\r\n        \r\n        success: \"bg-green-600 text-white hover:bg-green-700\",\r\n\r\n        destructive: \"bg-red-600 text-white hover:bg-red-700\",\r\n\r\n        outline: \"border border-gray-300 bg-transparent hover:bg-gray-100\",\r\n\r\n        ghost: \"hover:bg-gray-100\",\r\n\r\n        gradient: \"bg-gradient-to-r from-blue-500 to-purple-500 text-white\",\r\n\r\n        glass: \"border border-white/20 bg-white/10 backdrop-blur-md text-white\",\r\n\r\n        },       \r\n\r\n        size: {\r\n          sm: \"h-8 px-3\",\r\n          md: \"h-10 px-4\",\r\n          lg: \"h-12 px-6\",\r\n        },\r\n    },\r\n\r\n    defaultVariants: {\r\n      variant: \"success\",\r\n      size: \"md\",\r\n    },\r\n  }\r\n);\r\n\r\nexport interface ButtonProps\r\n  extends React.ButtonHTMLAttributes<HTMLButtonElement>,\r\n    VariantProps<typeof buttonVariants> {}\r\n\r\nexport function Button({\r\n  className,\r\n  variant,\r\n  size,\r\n  ...props\r\n}: ButtonProps) {\r\n  return (\r\n    <button\r\n      className={cn(buttonVariants({ variant, size }), className)}\r\n      {...props}\r\n    />\r\n  );\r\n}",
+      "type": "registry:ui"
+    }
+  ],
+  "type": "registry:ui"
+}
